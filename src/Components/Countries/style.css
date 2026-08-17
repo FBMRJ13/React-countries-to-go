@@ -1,0 +1,14 @@
+.design{
+     
+           border: 2px solid salmon;
+           border-radius: 20px;
+           padding: 20px;
+           margin: 30px;
+        
+}
+
+.grid{
+
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+}

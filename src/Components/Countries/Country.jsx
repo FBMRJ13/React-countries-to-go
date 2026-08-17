@@ -1,12 +1,22 @@
+import { use } from "react";
+import CountryDetails from "../CountryDetails";
+import './style.css'
 
-const Country = () => {
+const Country = ({countriesPromise}) => {
+const countries=use(countriesPromise);
+const countryData=countries.countries;
+console.log(countries);
+
     return (
-        <div>
-<h1>
-    hi this is from country
+        <div className="grid">
 
-    </h1>      
-      </div>
+{
+countryData.map(ctry=> <CountryDetails ctry={ctry} key={ctry.ccn3.ccn3}></CountryDetails>)
+
+}
+
+        </div>
+       
     );
 };
 
