@@ -3,12 +3,54 @@
            border: 2px solid salmon;
            border-radius: 20px;
            padding: 20px;
-           margin: 30px;
-        
+           
+            
+       
 }
 
 .grid{
 
    display: grid;
    grid-template-columns: repeat(3,1fr);
+   gap: 30px;
+}
+
+.arrange{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+.design h1{
+   font-size: 1.3rem;
+   line-height: 1.4;
+   margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .design {
+        padding: 15px;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 480px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .design {
+        padding: 12px;
+    }
+
+    .design h1 {
+        font-size: 1.1rem;
+    }
 }

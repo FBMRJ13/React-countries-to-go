@@ -1,22 +1,15 @@
 import { useState } from "react";
 
 
-const CountryDetails = ({ctry}) => {
+const CountryDetails = ({ctry,handleVisitedCountries}) => {
 
 const [status,setStatus]=useState(false);
-const [count,setCount]=useState(0);
 
 const Visited=()=>{
 
-    if(!status){
-        const x=count+1;
-        setCount(x);
-    }
-    else{
-        const y=count-1;
-        setCount(y);
-    }
+
     setStatus(!status);
+    handleVisitedCountries(ctry);
     
 
 }

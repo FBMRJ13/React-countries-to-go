@@ -17,7 +17,7 @@ function App() {
   return (
     <>
 
-    <h1>count:{}</h1>
+    
       <Suspense fallback='data is loading.....'>
         <Country countriesPromise={countriesPromise}></Country>
       </Suspense>
